@@ -1,0 +1,22 @@
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Sensitive configuration / backups
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.conf
+*.cfg
+*.bak
+*.backup
+*.tar
+*.tar.gz
+*.iso
