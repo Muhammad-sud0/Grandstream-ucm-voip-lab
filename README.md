@@ -1,92 +1,150 @@
 # Grandstream UCM Virtual PBX & VoIP Lab
 
-A hands-on lab documenting the deployment and testing of a virtual Grandstream UCM PBX in VMware, with Grandstream Wave used as a softphone endpoint.
+A hands-on VoIP lab documenting the deployment, configuration, and testing of a virtual Grandstream UCM PBX in VMware, using Grandstream Wave as a softphone endpoint.
 
-> **Scope note:** This is a lab project, not a production deployment. A physical IP phone was not used; Grandstream Wave was used to perform endpoint tests. Only describe cloud features and other functions that you personally configured and verified.
+## Project Overview
+
+This project explores the core concepts of IP telephony and Unified Communications through a virtual PBX lab.
+
+Grandstream UCM was deployed in a VMware virtual machine, SIP extensions were configured, and Grandstream Wave was used as a softphone to test communication between endpoints.
+
+A physical IP phone was not used in this lab.
 
 ## Objectives
 
-- Deploy Grandstream UCM as a virtual machine in VMware.
-- Create SIP extensions and test endpoint registration.
+- Deploy Grandstream UCM in a VMware virtual machine.
+- Configure SIP extensions and test endpoint registration.
 - Use Grandstream Wave as a softphone.
 - Configure and test an IVR call flow.
-- Explore the Grandstream cloud integration options used in this lab.
-- Test available Unified Communications features, including voice calls, chat, video calls, and screen sharing.
+- Explore Grandstream cloud integration.
+- Test Unified Communications features available in the lab environment.
 
 ## Lab Components
 
 | Component | Role |
 |---|---|
-| Grandstream UCM | Virtual PBX / call control |
-| VMware | Virtualization platform hosting the UCM |
-| Grandstream Wave | Softphone used as the SIP endpoint |
-| SIP extensions | Internal identities used for endpoint testing |
+| Grandstream UCM | Virtual PBX and call control |
+| VMware | Virtualization platform hosting UCM |
+| Grandstream Wave | Softphone endpoint |
+| SIP Extensions | Internal extension identities |
 | IVR | Automated call handling and routing |
 
 ## Implementation Summary
 
-1. Installed and started the Grandstream UCM software in a VMware virtual machine.
+1. Installed and started Grandstream UCM in a VMware virtual machine.
 2. Completed the initial PBX configuration.
 3. Created SIP extensions.
-4. Configured Grandstream Wave and used it to test extension registration and calls.
-5. Configured and tested an IVR flow.
-6. Explored the cloud integration functionality available in the lab.
-7. Tested the communication features available in the configured environment, including voice, chat, video, and screen sharing.
+4. Configured Grandstream Wave as a softphone.
+5. Tested SIP registration and internal voice calls.
+6. Configured and tested an IVR call flow.
+7. Explored Grandstream cloud integration.
+8. Tested communication features including voice calls, chat, video calls, screen sharing, and call recording.
 
-## Architecture
+## Lab Architecture
 
-See [Lab Architecture](docs/lab-architecture.md) and [Call Flow](docs/call-flow.md).
+The lab uses a virtualized PBX with SIP extensions and softphone endpoints.
 
 ```mermaid
 flowchart TD
     VM[VMware Virtual Machine] --> UCM[Grandstream UCM Virtual PBX]
     UCM --> SIP[SIP Extensions]
     SIP --> W1[Grandstream Wave Softphone]
-    SIP --> W2[Additional Wave Endpoint, if configured]
+    SIP --> W2[Additional Wave Endpoint]
     UCM --> IVR[IVR / Call Routing]
-    UCM -.-> CLOUD[Grandstream Cloud Integration]
+    UCM -.-> CLOUD[Cloud Integration]
 ```
 
-The diagram is a logical overview. It does not represent exact network paths, protocols beyond the tested SIP endpoint use, or a production topology.
+This diagram represents the logical lab setup and does not describe a production network topology.
 
-## Validation / Test Checklist
+## Validation and Testing
 
-- [ ] UCM administration interface accessible
-- [ ] SIP extension created
-- [ ] Grandstream Wave registered successfully
-- [ ] Internal voice call completed
-- [ ] IVR answered and routed a test call as configured
-- [ ] Cloud integration tested (document the exact feature used)
-- [ ] Chat tested
-- [ ] Video call tested
-- [ ] Screen sharing tested
-- [ ] Screenshots reviewed and sanitized before publication
+The following features were tested in the lab:
 
-Only check items that you personally verified.
+- UCM administration interface
+- SIP extension configuration
+- Grandstream Wave endpoint registration
+- Internal voice calls
+- IVR call handling and routing
+- Grandstream cloud integration options
+- Chat
+- Video calls
+- Screen sharing
+- Call recording
 
-## Screenshots
+## Project Screenshots
 
-Add your own sanitized screenshots to the [`screenshots/`](screenshots/) directory. Suggested evidence:
+The following screenshots document the lab configuration and testing.
 
-- UCM dashboard
-- SIP extension configuration (hide credentials)
-- IVR configuration
-- Grandstream Wave registration / call screen
-- Successful test call
-- Cloud integration page, if safe to share
+### Screenshot 1
+![Screenshot 1](screenshots/1.jpeg)
 
-The repository currently includes a placeholder README in that directory; it does not contain fabricated screenshots.
+### Screenshot 2
+![Screenshot 2](screenshots/2.jpeg)
+
+### Screenshot 3
+![Screenshot 3](screenshots/3.jpeg)
+
+### Screenshot 4
+![Screenshot 4](screenshots/4.jpeg)
+
+### Screenshot 5
+![Screenshot 5](screenshots/5.jpeg)
+
+### Screenshot 6
+![Screenshot 6](screenshots/6.jpeg)
+
+### Screenshot 7
+![Screenshot 7](screenshots/7.jpeg)
+
+### Screenshot 8
+![Screenshot 8](screenshots/8.jpeg)
+
+### Screenshot 9
+![Screenshot 9](screenshots/9.jpeg)
+
+### Screenshot 10
+![Screenshot 10](screenshots/10.jpeg)
+
+### Screenshot 11
+![Screenshot 11](screenshots/11.jpeg)
+
+### Screenshot 12
+![Screenshot 12](screenshots/12.jpeg)
+
+### Screenshot 13
+![Screenshot 13](screenshots/13.jpeg)
+
+### Screenshot 14
+![Screenshot 14](screenshots/14.jpeg)
+
+### Screenshot 15
+![Screenshot 15](screenshots/15.jpeg)
+
+### Screenshot 16
+![Screenshot 16](screenshots/16.jpeg)
+
+### Screenshot 17
+![Screenshot 17](screenshots/17.jpeg)
+
+### Screenshot 18
+![Screenshot 18](screenshots/18.jpeg)
+
+## Documentation
+
+- [Lab Architecture](docs/lab-architecture.md)
+- [Call Flow](docs/call-flow.md)
 
 ## Security and Privacy
 
-Before publishing, remove or blur:
+Sensitive information should not be shared publicly. Before publishing screenshots, ensure that they do not expose:
 
-- SIP passwords, authentication IDs, QR codes, and provisioning links
-- Cloud account details, tokens, and email addresses
-- Public IP addresses, sensitive hostnames, and private contact information
-- Any customer, employer, or third-party information
+- SIP passwords or authentication credentials
+- QR codes, provisioning links, or access tokens
+- Cloud account details or personal email addresses
+- Public IP addresses or sensitive hostnames
+- Employer, customer, or third-party confidential information
 
-Do not upload the UCM ISO, licensed software, firmware, configuration backups, or proprietary files unless you have permission and the applicable redistribution rights.
+Do not upload licensed ISO files, firmware, configuration backups, or proprietary software unless redistribution is permitted.
 
 ## Repository Structure
 
@@ -99,7 +157,10 @@ grandstream-ucm-voip-lab/
 │   ├── lab-architecture.md
 │   └── call-flow.md
 └── screenshots/
-    └── README.md
+    ├── 1.jpeg
+    ├── 2.jpeg
+    ├── 3.jpeg
+    └── ... 18 screenshots
 ```
 
 ## Author
