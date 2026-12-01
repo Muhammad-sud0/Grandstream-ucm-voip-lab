@@ -35,21 +35,3 @@ flowchart TD
 
 The IVR routes calls according to the options and destinations configured in the UCM. Add the actual menu options only if you want to disclose them.
 
-## 4. Features Tested
-
-Record only tests that were completed successfully:
-
-| Feature | Result / Notes |
-|---|---|
-| SIP extension setup | Add your verified result |
-| Grandstream Wave registration | Add your verified result |
-| Voice calling | Add your verified result |
-| IVR call flow | Add your verified result |
-| Cloud integration | Specify the exact feature tested |
-| Chat | Add your verified result |
-| Video calling | Add your verified result |
-| Screen sharing | Add your verified result |
-
-## 5. Troubleshooting Notes
-
-Use this section to record issues you encountered and how you resolved them. Do not add generic fixes as though they were performed in this lab.
