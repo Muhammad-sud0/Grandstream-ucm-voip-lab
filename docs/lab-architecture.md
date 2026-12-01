@@ -38,19 +38,8 @@ flowchart TB
     UCM -.-> CLOUD["Grandstream Cloud Service"]
 ```
 
-This is a logical diagram, not a packet-level network diagram. Add actual IP addressing, VLANs, NAT, firewall rules, and ports only if you have verified them and are comfortable publishing them.
+
 
 ## Endpoint Testing
 
 Grandstream Wave was used in place of a physical IP phone. It provided a software endpoint for testing the configured extension(s) and call behavior.
-
-## Details to Add (Optional)
-
-- UCM software version:
-- VMware product/version:
-- Guest operating system or deployment image:
-- Number of SIP extensions:
-- Cloud feature tested:
-- IVR destination / test scenario:
-
-Do not publish passwords, SIP secrets, tokens, or sensitive network details.
