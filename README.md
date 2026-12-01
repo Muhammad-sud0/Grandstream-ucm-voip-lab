@@ -75,15 +75,24 @@ The following features were tested in the lab:
 
 The following screenshots document the lab configuration and testing.
 
+
+## Project Screenshots
+
 ### Main Lab Overview
 
-\<p align="center">
-&#x20; \<img src="screenshots/1.jpeg" width="850" alt="Grandstream UCM Main Lab Overview">
-\</p>
+![Grandstream UCM Main Lab Overview](screenshots/1.jpeg)
 
 ### Configuration and Testing
 
-\<table>   \<tr>     \<td align="center">\<img src="screenshots/2.jpeg" width="250" alt="Screenshot 2">\</td>     \<td align="center">\<img src="screenshots/3.jpeg" width="250" alt="Screenshot 3">\</td>     \<td align="center">\<img src="screenshots/4.jpeg" width="250" alt="Screenshot 4">\</td>   \</tr>   \<tr>     \<td align="center">\<img src="screenshots/5.jpeg" width="250" alt="Screenshot 5">\</td>     \<td align="center">\<img src="screenshots/6.jpeg" width="250" alt="Screenshot 6">\</td>     \<td align="center">\<img src="screenshots/7.jpeg" width="250" alt="Screenshot 7">\</td>   \</tr>   \<tr>     \<td align="center">\<img src="screenshots/8.jpeg" width="250" alt="Screenshot 8">\</td>     \<td align="center">\<img src="screenshots/9.jpeg" width="250" alt="Screenshot 9">\</td>     \<td align="center">\<img src="screenshots/10.jpeg" width="250" alt="Screenshot 10">\</td>   \</tr>   \<tr>     \<td align="center">\<img src="screenshots/11.jpeg" width="250" alt="Screenshot 11">\</td>     \<td align="center">\<img src="screenshots/12.jpeg" width="250" alt="Screenshot 12">\</td>     \<td align="center">\<img src="screenshots/13.jpeg" width="250" alt="Screenshot 13">\</td>   \</tr>   \<tr>     \<td align="center">\<img src="screenshots/14.jpeg" width="250" alt="Screenshot 14">\</td>     \<td align="center">\<img src="screenshots/15.jpeg" width="250" alt="Screenshot 15">\</td>     \<td align="center">\<img src="screenshots/16.jpeg" width="250" alt="Screenshot 16">\</td>   \</tr>   \<tr>     \<td align="center">\<img src="screenshots/17.jpeg" width="250" alt="Screenshot 17">\</td>     \<td align="center">\<img src="screenshots/18.jpeg" width="250" alt="Screenshot 18">\</td>     \<td>\</td>   \</tr> \</table>
+| | | |
+|:---:|:---:|:---:|
+| ![Screenshot 2](screenshots/2.jpeg) | ![Screenshot 3](screenshots/3.jpeg) | ![Screenshot 4](screenshots/4.jpeg) |
+| ![Screenshot 5](screenshots/5.jpeg) | ![Screenshot 6](screenshots/6.jpeg) | ![Screenshot 7](screenshots/7.jpeg) |
+| ![Screenshot 8](screenshots/8.jpeg) | ![Screenshot 9](screenshots/9.jpeg) | ![Screenshot 10](screenshots/10.jpeg) |
+| ![Screenshot 11](screenshots/11.jpeg) | ![Screenshot 12](screenshots/12.jpeg) | ![Screenshot 13](screenshots/13.jpeg) |
+| ![Screenshot 14](screenshots/14.jpeg) | ![Screenshot 15](screenshots/15.jpeg) | ![Screenshot 16](screenshots/16.jpeg) |
+| ![Screenshot 17](screenshots/17.jpeg) | ![Screenshot 18](screenshots/18.jpeg) | |
+
 
 ## Documentation
 
